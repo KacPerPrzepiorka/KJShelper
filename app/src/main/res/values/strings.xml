@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KJS Manager</string>
+    <string name="nav_zawodnicy">Zawodnicy</string>
+    <string name="nav_czasy">Czasy</string>
+    <string name="nav_wyniki">Wyniki</string>
+    <string name="nav_historia">Historia</string>
+    <string name="cd_logo_kjs">Logo aplikacji KJS</string>
+    <string name="cd_udostepnij_raport">Udostepnij raport wynikow KJS</string>
+</resources>

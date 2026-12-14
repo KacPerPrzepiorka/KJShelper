@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.KjsHelper" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">@color/kjs_primary</item>
+        <item name="colorOnPrimary">@color/kjs_on_primary</item>
+        <item name="colorPrimaryContainer">@color/kjs_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/kjs_on_primary_container</item>
+        <item name="android:colorBackground">@color/kjs_bg</item>
+        <item name="colorSurface">@color/kjs_surface</item>
+        <item name="colorOnSurface">@color/kjs_text_primary</item>
+        <item name="colorSurfaceVariant">@color/kjs_surface_alt</item>
+        <item name="colorOnSurfaceVariant">@color/kjs_text_secondary</item>
+        <item name="colorOutline">@color/kjs_outline</item>
+    </style>
+</resources>

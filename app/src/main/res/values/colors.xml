@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="kjs_bg">#111317</color>
+    <color name="kjs_surface">#1B1F26</color>
+    <color name="kjs_surface_alt">#242A34</color>
+    <color name="kjs_primary">#E53935</color>
+    <color name="kjs_on_primary">#FFFFFF</color>
+    <color name="kjs_primary_container">#4A1514</color>
+    <color name="kjs_on_primary_container">#FFDAD6</color>
+    <color name="kjs_text_primary">#F3F5F8</color>
+    <color name="kjs_text_secondary">#B0B7C3</color>
+    <color name="kjs_outline">#3B4352</color>
+    <color name="kjs_ok">#4CAF50</color>
+    <color name="kjs_warn">#FFB300</color>
+</resources>
