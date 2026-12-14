@@ -80,9 +80,9 @@ erDiagram
     ZAWODNICY {
         INTEGER id PK
         TEXT imie_nazwisko
-        TEXT kod_startowy
+        TEXT kod_startowy UK
         TEXT klasa
-        INTEGER przejazd_testowy
+        INTEGER testowy_zaliczony
     }
     PRZEJAZDY {
         INTEGER id PK
@@ -95,10 +95,10 @@ erDiagram
     HISTORIA {
         INTEGER id PK
         TEXT wpis
-        INTEGER znacznik_czasu
+        INTEGER utworzono_ms
     }
 
-    ZAWODNICY ||--o{ PRZEJAZDY : "posiada przejazdy"
+    ZAWODNICY ||--o{ PRZEJAZDY : "posiada przejazdy (ON DELETE CASCADE)"
 ```
 
 ---
