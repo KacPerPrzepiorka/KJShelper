@@ -137,7 +137,7 @@ erDiagram
 ### Uruchomienie ze źródeł (Android Studio)
 1. Sklonuj repozytorium:
    ```bash
-   git clone <ADRES_REPOZYTORIUM_GIT>
+   git clone https://github.com/KacPerPrzepiorka/KJShelper.git
    ```
 2. Otwórz projekt w **Android Studio** i wykonaj synchronizację Gradle (**Sync Project with Gradle Files**).
 3. Uruchom emulator Android (np. API 34) lub podłącz urządzenie z włączonym debugowaniem USB.
